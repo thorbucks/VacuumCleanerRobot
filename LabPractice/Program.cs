@@ -168,6 +168,7 @@ namespace RobotCleaner
             robot.CleanCurrentSpot();
             x+=1;
         }
+        
 
         int y = 0;
         while (y < robot.Map.Height){
@@ -190,6 +191,50 @@ namespace RobotCleaner
     }
   }
 
+  public class SpiralStrategy : IStrategy
+  {
+    public void Clean(Robot robot)
+    {
+        int r = 1;
+        int d = 1;
+        int l = 2;
+        int u = 2;
+        int segmentLength = robot.Map.Width * robot.Map.Height;
+        int stepsTaken = 0;
+        while (stepsTaken < segmentLength)
+        {
+            for (int i = 0; i < r; i++)
+            {
+                robot.Move(robot.X + 1, robot.Y);
+                robot.CleanCurrentSpot();
+            }
+
+            for (int i = 0; i < d; i++)
+            {
+                robot.Move(robot.X, robot.Y + 1);
+                robot.CleanCurrentSpot();
+            }
+            
+            for (int i = 0; i < l; i++)
+            {
+                robot.Move(robot.X - 1, robot.Y);
+                robot.CleanCurrentSpot();
+            }
+            
+            for (int i = 0; i < u; i++)
+            {
+                robot.Move(robot.X, robot.Y - 1);
+                robot.CleanCurrentSpot();
+            }
+            r += 2;
+            d += 2;
+            l += 2;
+            u += 2;
+            stepsTaken += 4;
+        }
+    }
+  }
+
   public class Program
   {
 
@@ -200,7 +245,7 @@ namespace RobotCleaner
         int y = 10;
 
 
-        IStrategy some_strategy = new SomeStrategy();
+        IStrategy some_strategy = new SpiralStrategy();
 
         Map map = new Map(x, y);
         // map.Display( 10,10);
