@@ -158,6 +158,38 @@ namespace RobotCleaner
         }
     }
   }
+  public class PerimeterHuggerStrategy : IStrategy
+  {
+    public void Clean(Robot robot)
+    {
+        int x = 0;
+        while (x < robot.Map.Width){
+            robot.Move(robot.X + 1, robot.Y);
+            robot.CleanCurrentSpot();
+            x+=1;
+        }
+
+        int y = 0;
+        while (y < robot.Map.Height){
+            robot.Move(robot.X, robot.Y + 1);
+            robot.CleanCurrentSpot();
+            y+=1;
+        }
+
+        while (x > 0){
+            robot.Move(robot.X - 1, robot.Y);
+            robot.CleanCurrentSpot();
+            x-=1;
+        }
+
+        while (y > 0){
+            robot.Move(robot.X, robot.Y - 1);
+            robot.CleanCurrentSpot();
+            y-=1;
+        }
+    }
+  }
+
   public class Program
   {
 
