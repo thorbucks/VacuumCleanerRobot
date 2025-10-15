@@ -1,0 +1,12 @@
+C:\Users\jaeve\Desktop\PROGRAMMING\4th Year Programming\Sir ROy\midterm practice\Lab Practice\LabPractice\obj\Debug\net8.0\LabPractice.csproj.AssemblyReference.cache
+C:\Users\jaeve\Desktop\PROGRAMMING\4th Year Programming\Sir ROy\midterm practice\Lab Practice\LabPractice\obj\Debug\net8.0\LabPractice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jaeve\Desktop\PROGRAMMING\4th Year Programming\Sir ROy\midterm practice\Lab Practice\LabPractice\obj\Debug\net8.0\LabPractice.AssemblyInfoInputs.cache
+C:\Users\jaeve\Desktop\PROGRAMMING\4th Year Programming\Sir ROy\midterm practice\Lab Practice\LabPractice\obj\Debug\net8.0\LabPractice.AssemblyInfo.cs
+C:\Users\jaeve\Desktop\PROGRAMMING\4th Year Programming\Sir ROy\midterm practice\Lab Practice\LabPractice\obj\Debug\net8.0\LabPractice.csproj.CoreCompileInputs.cache
+c:\Users\jaeve\Desktop\PROGRAMMING\4th Year Programming\Sir ROy\midterm practice\Lab Practice\LabPractice\bin\Debug\net8.0\LabPractice.deps.json
+c:\Users\jaeve\Desktop\PROGRAMMING\4th Year Programming\Sir ROy\midterm practice\Lab Practice\LabPractice\bin\Debug\net8.0\LabPractice.dll
+c:\Users\jaeve\Desktop\PROGRAMMING\4th Year Programming\Sir ROy\midterm practice\Lab Practice\LabPractice\bin\Debug\net8.0\LabPractice.pdb
+c:\Users\jaeve\Desktop\PROGRAMMING\4th Year Programming\Sir ROy\midterm practice\Lab Practice\LabPractice\obj\Debug\net8.0\LabPractice.dll
+c:\Users\jaeve\Desktop\PROGRAMMING\4th Year Programming\Sir ROy\midterm practice\Lab Practice\LabPractice\obj\Debug\net8.0\refint\LabPractice.dll
+c:\Users\jaeve\Desktop\PROGRAMMING\4th Year Programming\Sir ROy\midterm practice\Lab Practice\LabPractice\obj\Debug\net8.0\LabPractice.pdb
+c:\Users\jaeve\Desktop\PROGRAMMING\4th Year Programming\Sir ROy\midterm practice\Lab Practice\LabPractice\obj\Debug\net8.0\ref\LabPractice.dll
